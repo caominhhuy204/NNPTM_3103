@@ -39,6 +39,10 @@ let filterExcel = function (req, file, cb) {
     }
 }
 module.exports = {
+    uploadFile: multer({
+        storage: storage,
+        limits: 20 * 1025 * 1025
+    }),
     uploadImage: multer({
         storage: storage,
         limits: 5 * 1025 * 1025,
